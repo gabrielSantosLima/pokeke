@@ -43,25 +43,25 @@
             <strong id="variant-label">Clássico</strong>
           </div>
           <button class="icon-btn speed-btn" id="speed-btn" type="button" title="Ritmo da mesa">
-            <span class="speed-icon">🐢</span><span class="speed-text">Calma</span>
+            <span class="speed-icon material-symbols-outlined" aria-hidden="true">hourglass_bottom</span><span class="speed-text">Calma</span>
           </button>
           <button class="icon-btn" id="sound-btn" type="button" title="Ligar/desligar som" aria-label="Som">
-            🔊
+            <span class="material-symbols-outlined" aria-hidden="true">volume_up</span>
           </button>
           <button class="icon-btn update-btn" id="update-btn" type="button" title="Atualizações" aria-label="Atualizações" hidden>
-            ⬆️
+            <span class="material-symbols-outlined" aria-hidden="true">system_update_alt</span>
           </button>
           <button class="icon-btn fullscreen-btn" id="fullscreen-btn" type="button" title="Alternar tela cheia" aria-label="Alternar tela cheia">
-            ⛶
+            <span class="material-symbols-outlined" aria-hidden="true">fullscreen</span>
           </button>
           <button class="icon-btn" id="theme-btn" type="button" title="Mudar tema" aria-label="Mudar tema">
-            🎨
+            <span class="material-symbols-outlined" aria-hidden="true">palette</span>
           </button>
           <button class="icon-btn" id="help-btn" type="button" title="Como jogar" aria-label="Como jogar">
-            ?
+            <span class="material-symbols-outlined" aria-hidden="true">help_outline</span>
           </button>
           <button class="icon-btn" id="restart-btn" type="button" title="Novo jogo" aria-label="Novo jogo">
-            ↻
+            <span class="material-symbols-outlined" aria-hidden="true">restart_alt</span>
           </button>
         </div>
       </header>
@@ -97,7 +97,7 @@
                 <div class="hand-hint" id="hand-hint"></div>
                 <div class="reaction-box" id="reaction-box">
                   <button class="reaction-btn" id="reaction-btn" type="button" title="Enviar reação" aria-label="Enviar reação">
-                    😀
+                    <span class="material-symbols-outlined" aria-hidden="true">add_reaction</span>
                   </button>
                   <div class="reaction-popover hidden" id="reaction-popover" aria-label="Reações"></div>
                 </div>
@@ -107,7 +107,7 @@
             <div class="variant-row" id="variant-row">
               <div class="power-tray" id="power-tray" hidden></div>
               <div class="power-intel" id="power-intel" hidden></div>
-              <button class="btn btn-ghost market-btn" id="market-btn" type="button" hidden>🛒 Mercado</button>
+              <button class="btn btn-ghost market-btn" id="market-btn" type="button" hidden><span class="material-symbols-outlined" aria-hidden="true">storefront</span> Mercado</button>
             </div>
 
             <div class="action-row" id="action-row">
@@ -158,7 +158,7 @@
 
     <div class="overlay" id="start-overlay">
       <div class="modal" role="dialog" aria-modal="true" aria-labelledby="start-title">
-        <button class="modal-close" id="start-close" type="button" title="Fechar" aria-label="Fechar menu">✕</button>
+        <button class="modal-close" id="start-close" type="button" title="Fechar" aria-label="Fechar menu"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-glow" aria-hidden="true"></div>
         <div class="modal-brand"><span>♠</span> POKEKE</div>
         <h2 id="start-title">Texas Hold'em</h2>
@@ -173,14 +173,14 @@
               <strong id="variant-carousel-title">Clássico</strong>
             </div>
             <div class="variant-carousel-nav">
-              <button id="variant-prev" type="button" title="Variante anterior" aria-label="Variante anterior">‹</button>
-              <button id="variant-next" type="button" title="Próxima variante" aria-label="Próxima variante">›</button>
+              <button id="variant-prev" type="button" title="Variante anterior" aria-label="Variante anterior"><span class="material-symbols-outlined" aria-hidden="true">chevron_left</span></button>
+              <button id="variant-next" type="button" title="Próxima variante" aria-label="Próxima variante"><span class="material-symbols-outlined" aria-hidden="true">chevron_right</span></button>
             </div>
           </div>
           <div class="variant-track" id="variant-track"></div>
           <div class="variant-detail">
             <p id="variant-description">Texas Hold'em puro, sem regras especiais.</p>
-            <button class="btn variant-tutorial-btn" id="variant-tutorial-link" type="button">📖 Como jogar esta variante</button>
+            <button class="btn variant-tutorial-btn" id="variant-tutorial-link" type="button"><span class="material-symbols-outlined" aria-hidden="true">menu_book</span> Como jogar esta variante</button>
           </div>
         </div>
 
@@ -247,9 +247,9 @@
                 <small>tempo entre as jogadas</small>
               </div>
               <div class="segmented" data-setting="speed">
-                <button type="button" data-value="calm" class="selected">🐢 Calma</button>
-                <button type="button" data-value="normal">⏱ Normal</button>
-                <button type="button" data-value="fast">⚡ Rápida</button>
+                <button type="button" data-value="calm" class="selected"><span class="material-symbols-outlined" aria-hidden="true">hourglass_bottom</span> Calma</button>
+                <button type="button" data-value="normal"><span class="material-symbols-outlined" aria-hidden="true">schedule</span> Normal</button>
+                <button type="button" data-value="fast"><span class="material-symbols-outlined" aria-hidden="true">bolt</span> Rápida</button>
               </div>
             </div>
           </div>
@@ -324,9 +324,9 @@
                 <small>tempo entre as jogadas</small>
               </div>
               <div class="segmented" data-setting="mpSpeed">
-                <button type="button" data-value="calm" class="selected">🐢 Calma</button>
-                <button type="button" data-value="normal">⏱ Normal</button>
-                <button type="button" data-value="fast">⚡ Rápida</button>
+                <button type="button" data-value="calm" class="selected"><span class="material-symbols-outlined" aria-hidden="true">hourglass_bottom</span> Calma</button>
+                <button type="button" data-value="normal"><span class="material-symbols-outlined" aria-hidden="true">schedule</span> Normal</button>
+                <button type="button" data-value="fast"><span class="material-symbols-outlined" aria-hidden="true">bolt</span> Rápida</button>
               </div>
             </div>
           </div>
@@ -370,7 +370,7 @@
 
     <div class="overlay hidden" id="lobby-overlay">
       <div class="modal modal-lobby" role="dialog" aria-modal="true" aria-labelledby="lobby-title">
-        <button class="modal-close" id="lobby-close" type="button" title="Sair da sala" aria-label="Sair da sala">✕</button>
+        <button class="modal-close" id="lobby-close" type="button" title="Sair da sala" aria-label="Sair da sala"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE · SALA</div>
         <h2 id="lobby-title">Sala</h2>
         <p class="modal-sub" id="lobby-sub">Aguardando jogadores…</p>
@@ -386,7 +386,7 @@
 
     <div class="overlay hidden" id="reconnect-overlay">
       <div class="modal modal-reconnect" role="dialog" aria-modal="true" aria-labelledby="reconnect-title">
-        <button class="modal-close" id="reconnect-close" type="button" title="Sair da sala" aria-label="Sair da sala">✕</button>
+        <button class="modal-close" id="reconnect-close" type="button" title="Sair da sala" aria-label="Sair da sala"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE</div>
         <h2 id="reconnect-title">Reconectando…</h2>
         <p class="modal-sub" id="reconnect-text">Sua vaga na mesa está reservada.</p>
@@ -401,7 +401,7 @@
           <span class="modal-brand"><span>♠</span> POKEKE · TUTORIAL</span>
           <div class="tutorial-head-actions">
             <button class="tutorial-skip" id="tutorial-skip" type="button">Pular</button>
-            <button class="modal-close modal-close--inline" id="tutorial-close" type="button" title="Fechar tutorial" aria-label="Fechar tutorial">✕</button>
+            <button class="modal-close modal-close--inline" id="tutorial-close" type="button" title="Fechar tutorial" aria-label="Fechar tutorial"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
           </div>
         </div>
         <div class="tutorial-visual" id="tutorial-visual"></div>
@@ -419,7 +419,7 @@
 
     <div class="overlay hidden" id="end-overlay">
       <div class="modal modal-end" role="dialog" aria-modal="true" aria-labelledby="end-title">
-        <button class="modal-close" id="end-close" type="button" title="Fechar" aria-label="Fechar resultado">✕</button>
+        <button class="modal-close" id="end-close" type="button" title="Fechar" aria-label="Fechar resultado"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand" id="end-brand"><span>♠</span> POKEKE</div>
         <h2 id="end-title">Fim de jogo</h2>
         <p class="modal-sub" id="end-text"></p>
@@ -434,7 +434,7 @@
 
     <div class="overlay hidden" id="error-overlay">
       <div class="modal modal-error" role="alertdialog" aria-modal="true" aria-labelledby="error-title">
-        <button class="modal-close" id="error-close" type="button" title="Fechar" aria-label="Fechar mensagem de erro">✕</button>
+        <button class="modal-close" id="error-close" type="button" title="Fechar" aria-label="Fechar mensagem de erro"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE</div>
         <h2 id="error-title">Algo deu errado</h2>
         <p class="modal-sub" id="error-text"></p>
@@ -447,7 +447,7 @@
 
     <div class="overlay hidden" id="update-overlay">
       <div class="modal modal-update" role="dialog" aria-modal="true" aria-labelledby="update-title">
-        <button class="modal-close" id="update-close" type="button" title="Fechar" aria-label="Fechar atualizações">✕</button>
+        <button class="modal-close" id="update-close" type="button" title="Fechar" aria-label="Fechar atualizações"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE · ATUALIZAÇÕES</div>
         <h2 id="update-title">Atualizações</h2>
         <p class="modal-sub" id="update-text"></p>
@@ -464,7 +464,7 @@
 
     <div class="overlay hidden" id="theme-overlay">
       <div class="modal modal-theme" role="dialog" aria-modal="true" aria-labelledby="theme-title">
-        <button class="modal-close" id="theme-close" type="button" title="Fechar" aria-label="Fechar temas">✕</button>
+        <button class="modal-close" id="theme-close" type="button" title="Fechar" aria-label="Fechar temas"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE · TEMA</div>
         <h2 id="theme-title">Escolha o visual</h2>
         <p class="modal-sub">O tema muda a mesa, os modais e as cartas. A escolha fica salva neste dispositivo.</p>
@@ -474,7 +474,7 @@
 
     <div class="overlay hidden" id="power-draft-overlay">
       <div class="modal modal-draft" role="dialog" aria-modal="true" aria-labelledby="power-draft-title">
-        <button class="modal-close" id="power-draft-close" type="button" title="Sortear cartas" aria-label="Sortear cartas">✕</button>
+        <button class="modal-close" id="power-draft-close" type="button" title="Sortear cartas" aria-label="Sortear cartas"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE · MESA ARCANA</div>
         <h2 id="power-draft-title">Escolha 2 cartas</h2>
         <p class="modal-sub">Suas escolhas são secretas. Clique em duas cartas e confirme. Elas valem só para esta mão.</p>
@@ -489,7 +489,7 @@
 
     <div class="overlay hidden" id="power-use-overlay">
       <div class="modal modal-power-use" role="dialog" aria-modal="true" aria-labelledby="power-use-title">
-        <button class="modal-close" id="power-use-close" type="button" title="Fechar" aria-label="Fechar carta de poder">✕</button>
+        <button class="modal-close" id="power-use-close" type="button" title="Fechar" aria-label="Fechar carta de poder"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE · CARTA DE PODER</div>
         <h2 id="power-use-title">Carta</h2>
         <p class="modal-sub" id="power-use-text"></p>
@@ -503,7 +503,7 @@
 
     <div class="overlay hidden" id="market-overlay">
       <div class="modal modal-market" role="dialog" aria-modal="true" aria-labelledby="market-title">
-        <button class="modal-close" id="market-close" type="button" title="Fechar" aria-label="Fechar mercado">✕</button>
+        <button class="modal-close" id="market-close" type="button" title="Fechar" aria-label="Fechar mercado"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         <div class="modal-brand"><span>♠</span> POKEKE · MERCADO</div>
         <h2 id="market-title">Ofertas da mão</h2>
         <p class="modal-sub">Uma compra por mão. O custo sai do seu stack e entra no pote.</p>

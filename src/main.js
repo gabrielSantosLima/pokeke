@@ -8,6 +8,7 @@ import { RemoteGame } from './remote-game.js';
 import { TUTORIAL_STEPS } from './tutorial.js';
 import { VARIANTS, POWER_BY_ID } from './variants.js';
 import { VARIANT_TUTORIALS } from './variant-tutorials.js';
+import { icon } from './icons.js';
 import {
   DEFAULT_CURSOR_COLOR,
   TableEffects,
@@ -494,7 +495,7 @@ function initTheme() {
 
 function updateFullscreenButton(active) {
   if (!els.fullscreenBtn) return;
-  els.fullscreenBtn.textContent = active ? '🗗' : '⛶';
+  els.fullscreenBtn.innerHTML = icon(active ? 'fullscreen_exit' : 'fullscreen');
   els.fullscreenBtn.classList.toggle('is-fullscreen', Boolean(active));
   els.fullscreenBtn.title = active ? 'Sair da tela cheia' : 'Entrar em tela cheia';
   els.fullscreenBtn.setAttribute(
@@ -752,7 +753,7 @@ document.querySelectorAll('#mode-tabs button').forEach((button) => {
 
 function refreshSpeedButton() {
   const preset = SPEEDS[currentSpeed] || SPEEDS.calm;
-  els.speed.innerHTML = `<span class="speed-icon">${preset.icon}</span><span class="speed-text">${preset.label}</span>`;
+  els.speed.innerHTML = `<span class="speed-icon material-symbols-outlined" aria-hidden="true">${preset.icon}</span><span class="speed-text">${preset.label}</span>`;
   els.speed.title = `Ritmo: ${preset.label} — clique para alternar`;
 }
 
@@ -786,7 +787,7 @@ refreshSpeedButton();
 
 function refreshSoundButton() {
   const muted = isMuted();
-  els.sound.textContent = muted ? '🔇' : '🔊';
+  els.sound.innerHTML = icon(muted ? 'volume_off' : 'volume_up');
   els.sound.classList.toggle('muted', muted);
   els.sound.title = muted ? 'Ativar som' : 'Desativar som';
 }

@@ -111,7 +111,7 @@ export const TUTORIAL_STEPS = [
   {
     title: 'Reaja e chame os amigos',
     text:
-      'Use o botão 😀 na barra de ações para mandar uma reação — os bots também provocam. Para jogar em rede local, crie uma sala ou entre em uma existente; os bots completam os lugares vazios.',
+      'Use o botão de reações na barra de ações para mandar uma reação — os bots também provocam. Para jogar em rede local, crie uma sala ou entre em uma existente; os bots completam os lugares vazios.',
     visual: `
       <div class="tut-col">
         <div class="tut-row tut-emojis">

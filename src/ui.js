@@ -3,6 +3,7 @@ import { evaluateBest } from './evaluator.js';
 import { sfx } from './audio.js';
 import { REACTION_GROUPS } from './reactions.js';
 import { POWER_BY_ID } from './variants.js';
+import { icon } from './icons.js';
 
 const STREET_LABELS = {
   preflop: 'Pré-flop',
@@ -327,7 +328,7 @@ export class PokerUI {
       this.el.marketBtn.hidden = !market || state.street === 'hand-end';
       if (market) {
         this.el.marketBtn.disabled = !market.canBuy;
-        this.el.marketBtn.textContent = market.bought ? '🛒 Compra feita' : '🛒 Mercado';
+        this.el.marketBtn.innerHTML = `${icon('storefront')}${market.bought ? 'Compra feita' : 'Mercado'}`;
         this.el.marketBtn.title = market.canBuy
           ? 'Abrir o mercado desta mão'
           : market.bought
@@ -367,7 +368,7 @@ export class PokerUI {
     popover.innerHTML = `
       <div class="reaction-head">
         <span class="reaction-title">Reações</span>
-        <button class="reaction-close" type="button" title="Fechar reações" aria-label="Fechar reações">✕</button>
+        <button class="reaction-close" type="button" title="Fechar reações" aria-label="Fechar reações">${icon('close')}</button>
       </div>
       <div class="reaction-tabs" role="tablist">
         ${REACTION_GROUPS.map(

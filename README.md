@@ -122,8 +122,8 @@ npm start
 In the desktop app, choose **Criar sala** to host, then share the shown IP:port
 or let others use **Entrar em sala → Procurar salas**. The host starts the
 match; bots fill the remaining seats. In solo or host mode, pick the variant
-before starting and use the 🎨 button to switch themes. Each variant has its own
-tutorial, available from the menu and from the `?` button.
+before starting and use the theme button to switch themes. Each variant has its
+own tutorial, available from the menu and from the help button.
 
 ## License
 
